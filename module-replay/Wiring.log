@@ -1,0 +1,3 @@
+'Seven.Wiring.firstWire' depends on axioms: [propext]
+'Seven.Wiring.secondWire' depends on axioms: [propext]
+'Seven.Wiring.Wire.lift' depends on axioms: [propext]

@@ -1,0 +1,1 @@
+'Seven.Gaussian.Quartic.fixedWt' depends on axioms: [propext, Classical.choice, Quot.sound]

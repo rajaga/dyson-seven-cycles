@@ -1,0 +1,2 @@
+'Seven.Rays.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Rays.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

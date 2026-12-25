@@ -1,0 +1,6864 @@
+{
+  "Seven.Bit.Contents": [],
+  "Seven.Bit.Ends": [],
+  "Seven.Bit.Factors": [],
+  "Seven.Bit.Pair": [],
+  "Seven.Bit.Raw": [],
+  "Seven.Bit.Split": [],
+  "Seven.Bit.Triple": [],
+  "Seven.Bit.UnitPair.obj": [],
+  "Seven.Bit.UnitPair.prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.UnitPair.rel": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.absent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.addDrop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.adv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.advDiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.advance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.atZero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.backE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.backNorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.bitLength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.bitParity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.blank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.blankCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.blankSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.bump": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.cancelDeleted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.changeGap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.changed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.charge": [],
+  "Seven.Bit.color": [],
+  "Seven.Bit.complementLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.cost": [],
+  "Seven.Bit.costD": [],
+  "Seven.Bit.costE": [],
+  "Seven.Bit.count": [],
+  "Seven.Bit.decodeBits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.decodeCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.decodeE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.decodeEncodeE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.decodeSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.delete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.deleted": [],
+  "Seven.Bit.denormalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.divAdv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.divSpec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.divide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.down": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.downUp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.drop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.dropAdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.effect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.emptyUnique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.encode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.encodeBits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.encodeCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.encodeDecodeE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.encodeSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.eraseEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.eraseGap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.etaCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.exponent": [],
+  "Seven.Bit.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.flatten": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.flipE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.fromBits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.gain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.gapExt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.has": [],
+  "Seven.Bit.inflate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.inject": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.memMerge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.membership": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.merge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.mergeCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.mergeN": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.mergeSplit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.noPart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.normBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.normCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.normSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.occurs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.packet": [],
+  "Seven.Bit.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.priceOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.put": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.residual": [],
+  "Seven.Bit.restSep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.roll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.rollUnroll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.sectionEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.sepRest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.signD": [],
+  "Seven.Bit.signE": [],
+  "Seven.Bit.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.size": [],
+  "Seven.Bit.splitBit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.splitMerge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.splitZero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.stepCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.strictExt": [
+    "Quot.sound"
+  ],
+  "Seven.Bit.three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.toBits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.toggle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.trade": [],
+  "Seven.Bit.tradeCharge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.tradeColor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.tradeCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.turnE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.twice": [
+    "propext"
+  ],
+  "Seven.Bit.undoToggle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.unroll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.unrollRoll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.up": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.upCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.upDown": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Bit.wtE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Chart.advance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Chart.compose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Chart.exactPeriod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Chart.iterate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Chart.rankStep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Chart.returns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Chart.walk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.Port": [],
+  "Seven.Circuit.agrees": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.boundary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.ends": [],
+  "Seven.Circuit.existsPath": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.exitAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.localExit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.recur": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.reverse": [],
+  "Seven.Circuit.reverseAux": [],
+  "Seven.Circuit.run": [],
+  "Seven.Circuit.search": [],
+  "Seven.Circuit.step": [],
+  "Seven.Circuit.successful": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Circuit.unique": [],
+  "Seven.Descent.color": [],
+  "Seven.Descent.lift": [],
+  "Seven.Descent.rest": [],
+  "Seven.Descent.solve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.Interior": [],
+  "Seven.Diagram.Links": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.Outside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.Remaining": [],
+  "Seven.Diagram.Rest": [],
+  "Seven.Diagram.action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.adjacency": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.conjugate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.coordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.correct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.cyclesFromInterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.enter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.enterColor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.exactSeven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.finiteCut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.gamma": [],
+  "Seven.Diagram.inner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.isolated": [],
+  "Seven.Diagram.joinCuts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.length": [],
+  "Seven.Diagram.listed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.member": [],
+  "Seven.Diagram.near": [],
+  "Seven.Diagram.negate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.negate7": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.orbit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.outBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.pack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.partner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.polarity": [],
+  "Seven.Diagram.polarityUnpack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.primaryBit": [],
+  "Seven.Diagram.rank": [],
+  "Seven.Diagram.rankBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.rankRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.reflectGamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.residue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.reverseStar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.roundtrip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.row": [],
+  "Seven.Diagram.rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.selected": [],
+  "Seven.Diagram.seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.shade": [],
+  "Seven.Diagram.sideOf": [
+    "propext"
+  ],
+  "Seven.Diagram.sizeRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.slotBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.slotFlip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.starColor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.stays": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.stepRank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.tint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.unpack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Diagram.width": [],
+  "Seven.Dyson.ClassAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.compose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.construction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.coordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.distinct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.equidistribution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.exactlyOnce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.rankAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.rankBijection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.sameOrbit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Dyson.sevenCycle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.State": [],
+  "Seven.Euler.allCosts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.back": [
+    "propext"
+  ],
+  "Seven.Euler.backOrdinary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.bits": [],
+  "Seven.Euler.bitsCombine": [],
+  "Seven.Euler.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.cancel": [
+    "propext"
+  ],
+  "Seven.Euler.cols": [],
+  "Seven.Euler.colsCombine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.colsEnd": [],
+  "Seven.Euler.colsMono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.combine": [],
+  "Seven.Euler.combineCols": [
+    "propext"
+  ],
+  "Seven.Euler.distinctCost": [],
+  "Seven.Euler.empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.len": [
+    "propext"
+  ],
+  "Seven.Euler.lenCombine": [
+    "propext"
+  ],
+  "Seven.Euler.ordinary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.ordinaryBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.parity": [],
+  "Seven.Euler.reverse": [
+    "propext"
+  ],
+  "Seven.Euler.same": [
+    "propext"
+  ],
+  "Seven.Euler.sign": [],
+  "Seven.Euler.signBits": [],
+  "Seven.Euler.sumShift": [
+    "propext"
+  ],
+  "Seven.Euler.toggle": [],
+  "Seven.Euler.trans": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Euler.wt": [],
+  "Seven.Evaluation.budget": [],
+  "Seven.Evaluation.complement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.jacobiPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.jc": [],
+  "Seven.Evaluation.linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.negativeFamily": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.positiveFamily": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.reflectCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.reflection": [],
+  "Seven.Evaluation.sampleCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.triPositive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Evaluation.zeroFactor": [
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Actual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Board": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Fiber": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.GoalRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Marked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.cubic1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.cubic2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.cubic3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.dotsRead0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.dotsRead1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.dotsRead2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.gammaIn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.gammaOut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.gammaRead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.indexLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.join": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.keyAt": [],
+  "Seven.Exit.Concrete.Readout.labelAt": [],
+  "Seven.Exit.Concrete.Readout.labelLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.leftGamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.markBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.markExt": [],
+  "Seven.Exit.Concrete.Readout.markedIn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.markedOut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.ordinal": [],
+  "Seven.Exit.Concrete.Readout.plain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.plainBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.plainIn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.plainOut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.read0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.read1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.read2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.rightGamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.signGamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.singleton": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.swapFirst": [
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.swapPlus": [],
+  "Seven.Exit.Concrete.Readout.tagged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.tripleNeg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Readout.wtSize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.Wt": [],
+  "Seven.Exit.Concrete.actualSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.allEuler": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.assembleCuts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.certificate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.colorLow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.completeRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.cutoffs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.ell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.hue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.includeLow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.includeLow_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.liftRow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.listed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.live": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.markIndex": [],
+  "Seven.Exit.Concrete.markListed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.markSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.markedD": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.markedDFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.markedProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.normalizer": [],
+  "Seven.Exit.Concrete.orbitFromCuts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.residualProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Concrete.term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Aterm": [],
+  "Seven.Exit.Differential.Bterm": [],
+  "Seven.Exit.Differential.Cterm": [],
+  "Seven.Exit.Differential.D": [],
+  "Seven.Exit.Differential.J": [],
+  "Seven.Exit.Differential.Plan.A1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.A2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.A3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.B0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.B1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.B2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.B3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.H1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.H2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.H3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.Inv": [],
+  "Seven.Exit.Differential.Plan.P1": [],
+  "Seven.Exit.Differential.Plan.P2": [],
+  "Seven.Exit.Differential.Plan.P3": [],
+  "Seven.Exit.Differential.Plan.Pos": [],
+  "Seven.Exit.Differential.Plan.Q1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.Q2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.Q3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.aExpand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.aFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.asX": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.aterms": [],
+  "Seven.Exit.Differential.Plan.bExpand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.bFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.baseIndex": [],
+  "Seven.Exit.Differential.Plan.blocks": [],
+  "Seven.Exit.Differential.Plan.bterms": [],
+  "Seven.Exit.Differential.Plan.cExpand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.cFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.cc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.collapse": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.const": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.convert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.cterms": [],
+  "Seven.Exit.Differential.Plan.d5": [],
+  "Seven.Exit.Differential.Plan.dFinite5": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.denP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.denominator": [],
+  "Seven.Exit.Differential.Plan.destination": [],
+  "Seven.Exit.Differential.Plan.dist1": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.dist2": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.dist3": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.doubled": [],
+  "Seven.Exit.Differential.Plan.dst": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.eA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.eB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.eC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.eCfinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.eCzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.ellFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.ellZero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.eraseOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.falseTint": [],
+  "Seven.Exit.Differential.Plan.fin1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.fin2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.fin3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.fourBlocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.glyph": [],
+  "Seven.Exit.Differential.Plan.h1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.h2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.h3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.iVal": [],
+  "Seven.Exit.Differential.Plan.input1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.input2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.input3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.insertEnd": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.instructions": [],
+  "Seven.Exit.Differential.Plan.kFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.mA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.mB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.mC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.map3": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.markZero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.neg3": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.negDist": [],
+  "Seven.Exit.Differential.Plan.negTimes": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.negateCancel": [],
+  "Seven.Exit.Differential.Plan.num": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.numerator": [],
+  "Seven.Exit.Differential.Plan.p1finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.p3finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.pairWord": [],
+  "Seven.Exit.Differential.Plan.paths": [
+    "Classical.choice",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.put3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.put4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.putC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.q1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.q2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.q3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.r3": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.sA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.sB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.sC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.sK": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.scaledFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.scaledOut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.scaledZero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.tail1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.tail2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.tail3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.threeP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.tripled": [],
+  "Seven.Exit.Differential.Plan.trueTint": [],
+  "Seven.Exit.Differential.Plan.turnSigns": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.twist": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.unpackEC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.unpackWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.vVal": [],
+  "Seven.Exit.Differential.Plan.wpA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.wpB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.Plan.wpC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.T": [],
+  "Seven.Exit.Differential.U": [],
+  "Seven.Exit.Differential.adjoin": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.base": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.block": [],
+  "Seven.Exit.Differential.blockProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.combine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.copies3": [],
+  "Seven.Exit.Differential.dFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.diff": [],
+  "Seven.Exit.Differential.discarded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.distributed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.double": [],
+  "Seven.Exit.Differential.drop": [],
+  "Seven.Exit.Differential.dropProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.expFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.expandAll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.expanded": [],
+  "Seven.Exit.Differential.first": [],
+  "Seven.Exit.Differential.getMark": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.keep": [],
+  "Seven.Exit.Differential.keepProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.last": [],
+  "Seven.Exit.Differential.lastProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.leftIdx": [],
+  "Seven.Exit.Differential.leftMark": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.leibniz3": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.moveA": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.moveB": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.moveC": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.negPair": [],
+  "Seven.Exit.Differential.negate": [],
+  "Seven.Exit.Differential.negativeParity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.neutral": [],
+  "Seven.Exit.Differential.normalizedMarks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.oppRel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.opposite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.orig": [],
+  "Seven.Exit.Differential.pair": [],
+  "Seven.Exit.Differential.pairAt": [],
+  "Seven.Exit.Differential.pairStep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.plusAssoc": [],
+  "Seven.Exit.Differential.prod": [],
+  "Seven.Exit.Differential.prodFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.product4": [],
+  "Seven.Exit.Differential.putMark": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.reflColor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.reflCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.regroup": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.reorder3": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.revInt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.rhs": [],
+  "Seven.Exit.Differential.rightIdx": [],
+  "Seven.Exit.Differential.rightMark": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.rightNeg": [],
+  "Seven.Exit.Differential.route": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.shape": [],
+  "Seven.Exit.Differential.shaped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.shiftPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.shiftUnit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.sideA": [],
+  "Seven.Exit.Differential.sideB": [],
+  "Seven.Exit.Differential.sideC": [],
+  "Seven.Exit.Differential.simple": [],
+  "Seven.Exit.Differential.simpleB": [],
+  "Seven.Exit.Differential.simpleProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.splitBlock": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.splitZero": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.spread": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.square": [],
+  "Seven.Exit.Differential.standard": [],
+  "Seven.Exit.Differential.standardB": [],
+  "Seven.Exit.Differential.standardProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.standardize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.swapOuter": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.through": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.turnDot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.turnUnit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.Differential.twice": [],
+  "Seven.Exit.Differential.underneath": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.undo": [
+    "propext"
+  ],
+  "Seven.Exit.Differential.whole": [],
+  "Seven.Exit.Payload": [],
+  "Seven.Exit.allowed": [],
+  "Seven.Exit.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.bit": [],
+  "Seven.Exit.colorEnter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.cycles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.decode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.encode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.enter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.enterLeave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.idx": [],
+  "Seven.Exit.inRange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.keyBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.label": [],
+  "Seven.Exit.leave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.leaveEnter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.orbit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.paint": [],
+  "Seven.Exit.position": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.remaining": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.remainingAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.rev": [],
+  "Seven.Exit.side": [
+    "propext"
+  ],
+  "Seven.Exit.slot": [],
+  "Seven.Exit.tag": [],
+  "Seven.Exit.tags": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.turnRank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.turnTwice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Exit.valid": [],
+  "Seven.Fiber": [],
+  "Seven.Folded.anchors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Folded.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Folded.depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Folded.drop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Folded.h": [],
+  "Seven.Folded.system": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.Before": [],
+  "Seven.Four.Both": [],
+  "Seven.Four.Cutoff": [],
+  "Seven.Four.Head": [],
+  "Seven.Four.Minus": [],
+  "Seven.Four.S": [],
+  "Seven.Four.Scene": [],
+  "Seven.Four.Series": [],
+  "Seven.Four.State": [],
+  "Seven.Four.U": [],
+  "Seven.Four.W": [],
+  "Seven.Four.Whole": [],
+  "Seven.Four.advance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.allTerms": [],
+  "Seven.Four.backInto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.backOut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.backward": [],
+  "Seven.Four.base": [],
+  "Seven.Four.bf": [
+    "propext"
+  ],
+  "Seven.Four.bilateral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.bilateralCost": [],
+  "Seven.Four.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.changeSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.changeWt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.clearRight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.composeW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.convolve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.convolved": [],
+  "Seven.Four.cutoffHigh": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.cutoffStep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.debt": [],
+  "Seven.Four.downCut": [],
+  "Seven.Four.endWt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.expandAll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.fb": [
+    "propext"
+  ],
+  "Seven.Four.finishNegative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.finiteLast": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.finiteMinus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.finiteS": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.finiteStart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.finiteU": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.finiteW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.foldCost": [],
+  "Seven.Four.foldNext": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.forward": [],
+  "Seven.Four.forwardCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.forwardW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.go": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.headAt": [],
+  "Seven.Four.into": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.iterateW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.last": [],
+  "Seven.Four.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.leftPair": [],
+  "Seven.Four.lowRank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.natSection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.negPrice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.negSection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.negativeRel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.nonzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.offsetW": [
+    "propext"
+  ],
+  "Seven.Four.out": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.posRel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.priorPacket": [],
+  "Seven.Four.reflectAll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.reflectTerm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.reflectedTail": [],
+  "Seven.Four.remnant": [],
+  "Seven.Four.remnantFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.retreat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.sameW": [],
+  "Seven.Four.section7": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.sevenTerms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.shiftFour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.shiftWithEuler": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.start": [],
+  "Seven.Four.translated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.turnBefore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Four.upCut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.P": [],
+  "Seven.Gaussian.Cubic.V": [],
+  "Seven.Gaussian.Cubic.act": [],
+  "Seven.Gaussian.Cubic.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.cancelled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.conserve1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.conserve2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.conserve3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.deg": [],
+  "Seven.Gaussian.Cubic.degree": [],
+  "Seven.Gaussian.Cubic.difference": [],
+  "Seven.Gaussian.Cubic.energy": [],
+  "Seven.Gaussian.Cubic.family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.fixed1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.fixed2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.fixed3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.marked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.nodes1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.nodes2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.nodes3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.one": [],
+  "Seven.Gaussian.Cubic.oneNode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.p1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.p2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.p3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.parity": [],
+  "Seven.Gaussian.Cubic.shifts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.sign": [],
+  "Seven.Gaussian.Cubic.term": [],
+  "Seven.Gaussian.Cubic.three": [],
+  "Seven.Gaussian.Cubic.threeNode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Cubic.up": [],
+  "Seven.Gaussian.Cubic.zero": [],
+  "Seven.Gaussian.Cubic.zeroNode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Dot": [],
+  "Seven.Gaussian.Family.conserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Family.lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Family.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Family.theta": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.G": [],
+  "Seven.Gaussian.Proper": [],
+  "Seven.Gaussian.Proper.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Proper.offset": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Proper.slice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Proper.union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.Q": [],
+  "Seven.Gaussian.Quartic.V": [],
+  "Seven.Gaussian.Quartic.abc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.abcCost": [],
+  "Seven.Gaussian.Quartic.abcSign": [],
+  "Seven.Gaussian.Quartic.abcWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.act": [],
+  "Seven.Gaussian.Quartic.affineTerm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.atMinus": [],
+  "Seven.Gaussian.Quartic.atZero": [],
+  "Seven.Gaussian.Quartic.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.cancelled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.deg": [],
+  "Seven.Gaussian.Quartic.degree": [],
+  "Seven.Gaussian.Quartic.difference": [],
+  "Seven.Gaussian.Quartic.energy": [],
+  "Seven.Gaussian.Quartic.family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.fixedCharge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.fixedWt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.minus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.nodes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.pack": [],
+  "Seven.Gaussian.Quartic.parity": [],
+  "Seven.Gaussian.Quartic.pk": [
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.sig": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.sign": [],
+  "Seven.Gaussian.Quartic.term": [],
+  "Seven.Gaussian.Quartic.unpack": [],
+  "Seven.Gaussian.Quartic.unpk": [
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.up": [],
+  "Seven.Gaussian.Quartic.withDenominators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.Quartic.word": [],
+  "Seven.Gaussian.Quartic.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.backShift": [
+    "propext"
+  ],
+  "Seven.Gaussian.carry": [],
+  "Seven.Gaussian.carryHEq": [],
+  "Seven.Gaussian.denominator": [],
+  "Seven.Gaussian.dotCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.dotSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.exceptional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.finiteInt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.fromShift": [
+    "propext"
+  ],
+  "Seven.Gaussian.interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.jacobi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.mirrorBack": [
+    "propext"
+  ],
+  "Seven.Gaussian.mirrorDot": [
+    "propext"
+  ],
+  "Seven.Gaussian.normalized": [],
+  "Seven.Gaussian.ofZero": [],
+  "Seven.Gaussian.positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.productSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.productWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.proper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.reflectedMarks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.shiftBoard": [],
+  "Seven.Gaussian.shiftDerivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.sumWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.toZero": [
+    "propext"
+  ],
+  "Seven.Gaussian.translatedColor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.translatedCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Gaussian.twiceZero": [
+    "propext"
+  ],
+  "Seven.Gaussian.zeroSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.cost": [],
+  "Seven.Grid.distance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.eps": [],
+  "Seven.Grid.epsPos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.localCharges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.localNode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Grid.strict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Sets.asInt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Sets.fromPieces": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Sets.fromSets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Sets.fullWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Sets.insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Sets.remove": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Stream": [],
+  "Seven.Jacobi.Strict.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Strict.addRest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Strict.base": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Strict.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Strict.lim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Strict.rest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Strict.restAdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.Strict.spacing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.chargeSign": [],
+  "Seven.Jacobi.color": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.colorEncode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.conserved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.decode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.decodeEncode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.encode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.encodeDecode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.grade": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.matchJ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.parityLengths": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.partner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.rawCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.reversePath": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.side": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.starFirst": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.starLength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Jacobi.wire": [
+    "propext"
+  ],
+  "Seven.Jacobi.wired": [
+    "propext"
+  ],
+  "Seven.Labels.A": [],
+  "Seven.Labels.B": [],
+  "Seven.Labels.C": [],
+  "Seven.Labels.J": [],
+  "Seven.Labels.O": [],
+  "Seven.Labels.U": [],
+  "Seven.Labels.X": [],
+  "Seven.Labels.Y": [],
+  "Seven.Labels.Z": [],
+  "Seven.Labels.cube": [],
+  "Seven.Labels.cubicNodes": [],
+  "Seven.Labels.eta": [],
+  "Seven.Labels.euler": [],
+  "Seven.Labels.f": [],
+  "Seven.Labels.g": [],
+  "Seven.Labels.inv": [],
+  "Seven.Labels.left": [],
+  "Seven.Labels.markedCubic": [],
+  "Seven.Labels.nodes": [],
+  "Seven.Labels.packet": [],
+  "Seven.Labels.part1": [],
+  "Seven.Labels.part2": [],
+  "Seven.Labels.prod": [],
+  "Seven.Labels.q": [],
+  "Seven.Labels.quartic": [],
+  "Seven.Labels.quarticNodes": [],
+  "Seven.Labels.rows": [],
+  "Seven.Labels.sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Labels.samples": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Labels.scale": [],
+  "Seven.Labels.slotSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Labels.slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Labels.sq": [],
+  "Seven.Lanes.Board": [],
+  "Seven.Lanes.F": [],
+  "Seven.Lanes.K": [],
+  "Seven.Lanes.N": [],
+  "Seven.Lanes.all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Lanes.paint": [],
+  "Seven.Lanes.paintEq": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Lanes.place": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Lanes.placeRead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Lanes.preserves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Lanes.readAt": [],
+  "Seven.Lanes.readPlace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Lanes.solve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Lanes.system": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Listed": [],
+  "Seven.Listed.bits": [
+    "propext"
+  ],
+  "Seven.Listed.emb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Listed.funcs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Listed.prod": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Listed.sigma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Listed.sum": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.Edge": [],
+  "Seven.Marking.Index": [],
+  "Seven.Marking.Triangle": [],
+  "Seven.Marking.active": [],
+  "Seven.Marking.dir": [],
+  "Seven.Marking.indexMatch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.only": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.other": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.plot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.plotRecover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.plotSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.polarity": [],
+  "Seven.Marking.product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.recoverPlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.start": [],
+  "Seven.Marking.stop": [],
+  "Seven.Marking.toEdge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.toEdgeIndex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.toIndex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.toIndexEdge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Marking.traverses": [],
+  "Seven.Marking.trichotomy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Match.Bound": [],
+  "Seven.Match.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Match.chain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Match.free": [
+    "propext"
+  ],
+  "Seven.Match.splice": [
+    "propext"
+  ],
+  "Seven.Nodes.delta": [],
+  "Seven.Nodes.fold": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Nodes.grid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Nodes.potential": [],
+  "Seven.Nodes.translate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Nodes.window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Board": [],
+  "Seven.Packet.DerivZero": [],
+  "Seven.Packet.Direct.compose": [],
+  "Seven.Packet.Direct.lift": [],
+  "Seven.Packet.Direct.route": [],
+  "Seven.Packet.Iso.assoc": [
+    "propext"
+  ],
+  "Seven.Packet.Iso.commute": [
+    "propext"
+  ],
+  "Seven.Packet.Iso.distribute": [],
+  "Seven.Packet.Iso.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Iso.flipSign": [],
+  "Seven.Packet.Iso.idIso": [],
+  "Seven.Packet.Iso.join": [
+    "propext"
+  ],
+  "Seven.Packet.Iso.pull": [],
+  "Seven.Packet.Iso.rev": [],
+  "Seven.Packet.Iso.tensor": [
+    "propext"
+  ],
+  "Seven.Packet.Iso.thenIso": [],
+  "Seven.Packet.Iso.transport": [
+    "propext"
+  ],
+  "Seven.Packet.Iso.unit": [
+    "propext"
+  ],
+  "Seven.Packet.Leading.Split": [],
+  "Seven.Packet.Leading.Tail": [],
+  "Seven.Packet.Leading.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.inverse": [],
+  "Seven.Packet.Leading.inverseFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.inverseRel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.join": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.joinUnjoin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.mergeSplit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.mergeUnit": [],
+  "Seven.Packet.Leading.nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.positiveCost": [],
+  "Seven.Packet.Leading.residual": [],
+  "Seven.Packet.Leading.residualFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.shade": [],
+  "Seven.Packet.Leading.smallLists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.splitMerge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.splitUnit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.unjoin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Leading.unjoinJoin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.Rel": [],
+  "Seven.Packet.SlotAt": [],
+  "Seven.Packet.ZBoard": [],
+  "Seven.Packet.addCancelled": [
+    "propext"
+  ],
+  "Seven.Packet.assemble": [],
+  "Seven.Packet.atNode": [],
+  "Seven.Packet.combine": [
+    "propext"
+  ],
+  "Seven.Packet.cost": [],
+  "Seven.Packet.derivative": [],
+  "Seven.Packet.endpoints": [],
+  "Seven.Packet.eval": [],
+  "Seven.Packet.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.factors": [],
+  "Seven.Packet.family": [],
+  "Seven.Packet.familyRel": [
+    "propext"
+  ],
+  "Seven.Packet.follow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.gather": [],
+  "Seven.Packet.joinMark": [],
+  "Seven.Packet.js": [],
+  "Seven.Packet.leibniz": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.listBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.listedSlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.lists": [],
+  "Seven.Packet.mark": [],
+  "Seven.Packet.marked": [],
+  "Seven.Packet.markedZero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.neg": [],
+  "Seven.Packet.one": [],
+  "Seven.Packet.optional": [],
+  "Seven.Packet.parallelRel": [
+    "propext"
+  ],
+  "Seven.Packet.parity": [],
+  "Seven.Packet.passive": [],
+  "Seven.Packet.placeZero": [],
+  "Seven.Packet.plus": [],
+  "Seven.Packet.pr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.pullCancel": [],
+  "Seven.Packet.readZero": [],
+  "Seven.Packet.reciprocal": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Packet.reflRel": [],
+  "Seven.Packet.rejoin": [],
+  "Seven.Packet.rp": [],
+  "Seven.Packet.signJoin": [
+    "propext"
+  ],
+  "Seven.Packet.sj": [],
+  "Seven.Packet.slice": [],
+  "Seven.Packet.spectator": [
+    "propext"
+  ],
+  "Seven.Packet.splitMark": [],
+  "Seven.Packet.swapRel": [
+    "propext"
+  ],
+  "Seven.Packet.times": [],
+  "Seven.Packet.timesRel": [
+    "propext"
+  ],
+  "Seven.Packet.toggleZero": [
+    "propext"
+  ],
+  "Seven.Packet.tone": [],
+  "Seven.Packet.transfer": [],
+  "Seven.Packet.weightJoin": [],
+  "Seven.Packet.zeroSign": [],
+  "Seven.Pairing.ofMatch": [
+    "Classical.choice"
+  ],
+  "Seven.Pentagonal.Pool": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.atWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.classify": [],
+  "Seven.Pentagonal.classifyPart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.conservedE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.exposed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.matchE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.part": [],
+  "Seven.Pentagonal.pos": [
+    "propext"
+  ],
+  "Seven.Pentagonal.residueWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.sectionPart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Pentagonal.sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.J": [],
+  "Seven.ProductJ.Raw": [],
+  "Seven.ProductJ.bits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.bitsBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.chargeSplit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.enter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.extSets": [],
+  "Seven.ProductJ.fromOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.gap": [],
+  "Seven.ProductJ.leave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.make": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.makeSplit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.oneCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.relation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.series": [],
+  "Seven.ProductJ.sets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.splitMake": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.ProductJ.toOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.A": [],
+  "Seven.Quint.Cross.D": [],
+  "Seven.Quint.Cross.J": [],
+  "Seven.Quint.Cross.J2": [],
+  "Seven.Quint.Cross.L": [],
+  "Seven.Quint.Cross.R": [],
+  "Seven.Quint.Cross.X": [],
+  "Seven.Quint.Cross.afterX": [],
+  "Seven.Quint.Cross.again": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.before": [],
+  "Seven.Quint.Cross.checkLeft": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.col": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.colors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.costs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.d": [],
+  "Seven.Quint.Cross.endStep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.evaluate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.factor": [],
+  "Seven.Quint.Cross.flipFactor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.g": [],
+  "Seven.Quint.Cross.identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.largeE": [],
+  "Seven.Quint.Cross.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.next": [],
+  "Seven.Quint.Cross.obj": [],
+  "Seven.Quint.Cross.raw": [],
+  "Seven.Quint.Cross.recover": [],
+  "Seven.Quint.Cross.reflect": [],
+  "Seven.Quint.Cross.round": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.sectionMatch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.send": [],
+  "Seven.Quint.Cross.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.signedShort": [],
+  "Seven.Quint.Cross.start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Cross.step": [],
+  "Seven.Quint.Cross.turn": [],
+  "Seven.Quint.Cross.twice": [
+    "propext"
+  ],
+  "Seven.Quint.E": [],
+  "Seven.Quint.P": [],
+  "Seven.Quint.P2": [],
+  "Seven.Quint.Piece": [],
+  "Seven.Quint.Raw": [],
+  "Seven.Quint.Rows7.FourIndices": [],
+  "Seven.Quint.Rows7.Normalize.D": [],
+  "Seven.Quint.Rows7.Normalize.Dfinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.Payload": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.R1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.R2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.R3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.R4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.R5": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.R6": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.Token": [],
+  "Seven.Quint.Rows7.Normalize.append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.atom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.attr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.build": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.cell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.chain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.checked": [
+    "Classical.choice",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.classes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.col": [],
+  "Seven.Quint.Rows7.Normalize.collect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.column": [],
+  "Seven.Quint.Rows7.Normalize.combine": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.directWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.dist4": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.dropUnit": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.emitOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.emitTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.erase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.eulerRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.execute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.factorTerm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.factors": [],
+  "Seven.Quint.Rows7.Normalize.finiteData": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.four": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.fromC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.hasPre": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.identify": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.idx": [],
+  "Seven.Quint.Rows7.Normalize.inject": [],
+  "Seven.Quint.Rows7.Normalize.inverseWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.layout": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.localMove": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.map4": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.move": [
+    "Classical.choice",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.multiplier": [],
+  "Seven.Quint.Rows7.Normalize.negative": [],
+  "Seven.Quint.Rows7.Normalize.neutral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.obj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ordered": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.out": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.outFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.outer": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.paint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.palette": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.place": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ports": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.prepend": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.program": [],
+  "Seven.Quint.Rows7.Normalize.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.readWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.reduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.reorder": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.retint": [],
+  "Seven.Quint.Rows7.Normalize.rowsFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleAB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleAI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleBC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleBI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleCA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleCI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleIA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleIB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleIC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.ruleII": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.run": [
+    "Classical.choice",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.scale": [],
+  "Seven.Quint.Rows7.Normalize.scaled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.shiftCol": [],
+  "Seven.Quint.Rows7.Normalize.side": [],
+  "Seven.Quint.Rows7.Normalize.signedD": [],
+  "Seven.Quint.Rows7.Normalize.signedFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.signedPart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.signedRow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.singletonIso": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.source": [],
+  "Seven.Quint.Rows7.Normalize.splitLast": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.swapBA": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.sym": [],
+  "Seven.Quint.Rows7.Normalize.target": [],
+  "Seven.Quint.Rows7.Normalize.targetIso": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.terms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.three": [],
+  "Seven.Quint.Rows7.Normalize.tint": [],
+  "Seven.Quint.Rows7.Normalize.tintR": [],
+  "Seven.Quint.Rows7.Normalize.tintRel": [],
+  "Seven.Quint.Rows7.Normalize.tintSum": [],
+  "Seven.Quint.Rows7.Normalize.uncharged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.unique": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.withC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.zeroData": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.Normalize.zeroOut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.T": [],
+  "Seven.Quint.Rows7.W": [],
+  "Seven.Quint.Rows7.WA": [],
+  "Seven.Quint.Rows7.WB": [],
+  "Seven.Quint.Rows7.WC": [],
+  "Seven.Quint.Rows7.addColor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.arrange": [],
+  "Seven.Quint.Rows7.arrangeBack": [],
+  "Seven.Quint.Rows7.canonical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.canonicalFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.cleared": [],
+  "Seven.Quint.Rows7.clearedFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.convertRow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.den": [],
+  "Seven.Quint.Rows7.diagrams": [],
+  "Seven.Quint.Rows7.enters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.expandC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.factorPositive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.flat": [],
+  "Seven.Quint.Rows7.flatten": [],
+  "Seven.Quint.Rows7.fourCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.fwd": [],
+  "Seven.Quint.Rows7.groupedCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.groupedSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.inputCancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.insert": [],
+  "Seven.Quint.Rows7.insertCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.insertSign": [],
+  "Seven.Quint.Rows7.insertTake": [],
+  "Seven.Quint.Rows7.invProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.invWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.invWordProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.invX": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.left": [],
+  "Seven.Quint.Rows7.leftFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.letters": [],
+  "Seven.Quint.Rows7.mid": [],
+  "Seven.Quint.Rows7.other": [],
+  "Seven.Quint.Rows7.outputCancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.part": [],
+  "Seven.Quint.Rows7.pentBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.pentFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.permSign": [],
+  "Seven.Quint.Rows7.permWt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.principal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.rawFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.regroup": [],
+  "Seven.Quint.Rows7.rev": [],
+  "Seven.Quint.Rows7.right": [],
+  "Seven.Quint.Rows7.rightFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.sameSign": [],
+  "Seven.Quint.Rows7.sameWt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.singleProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.take": [],
+  "Seven.Quint.Rows7.takeInsert": [],
+  "Seven.Quint.Rows7.top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.triple": [],
+  "Seven.Quint.Rows7.tuple": [],
+  "Seven.Quint.Rows7.undo": [],
+  "Seven.Quint.Rows7.unflat": [
+    "propext"
+  ],
+  "Seven.Quint.Rows7.unflatten": [],
+  "Seven.Quint.Rows7.unitX": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.uns": [],
+  "Seven.Quint.Rows7.unshift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.word": [],
+  "Seven.Quint.Rows7.wordProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.x1": [],
+  "Seven.Quint.Rows7.x2": [],
+  "Seven.Quint.Rows7.x3": [],
+  "Seven.Quint.Rows7.xFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.xyz": [],
+  "Seven.Quint.Rows7.z": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.Rows7.zProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.State": [],
+  "Seven.Quint.V": [],
+  "Seven.Quint.along": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.back": [],
+  "Seven.Quint.backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.board": [],
+  "Seven.Quint.bulk": [],
+  "Seven.Quint.decEnc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.decode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.dissection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.encDec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.encode": [],
+  "Seven.Quint.encodeSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.encodeWt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.evenEuler": [],
+  "Seven.Quint.expose": [],
+  "Seven.Quint.extra": [],
+  "Seven.Quint.forward": [],
+  "Seven.Quint.go": [],
+  "Seven.Quint.inClass": [],
+  "Seven.Quint.index": [],
+  "Seven.Quint.inject": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.input": [],
+  "Seven.Quint.invol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.jump": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.jumps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.mergeSplit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.nilRows": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.off": [],
+  "Seven.Quint.offset": [],
+  "Seven.Quint.onlyEmpty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.origin": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.output": [],
+  "Seven.Quint.pack": [],
+  "Seven.Quint.pair": [],
+  "Seven.Quint.pairCharge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.pieces": [],
+  "Seven.Quint.quintuple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.rawCancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.removeEven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.repack": [
+    "propext"
+  ],
+  "Seven.Quint.resWt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.residue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.residues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.rest": [],
+  "Seven.Quint.rhs": [],
+  "Seven.Quint.rowPacket": [],
+  "Seven.Quint.short": [],
+  "Seven.Quint.shortProduct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.shorten": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.splitIndex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.splitMerge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.stays": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Quint.tail": [],
+  "Seven.Quint.wt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.High": [],
+  "Seven.Rays.Low": [],
+  "Seven.Rays.Tail": [],
+  "Seven.Rays.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.highBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.highCost": [],
+  "Seven.Rays.highProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.intBox": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.jacProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.lowBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.lowCost": [],
+  "Seven.Rays.lowProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.lowSet": [],
+  "Seven.Rays.node": [],
+  "Seven.Rays.rest": [],
+  "Seven.Rays.rowsBox": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rays.sign": [],
+  "Seven.Reduction.E": [],
+  "Seven.Reduction.End": [],
+  "Seven.Reduction.Focus": [],
+  "Seven.Reduction.FourAction.asFamily": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.grid0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.grid1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.grid2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.interp0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.interp1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.interp2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.interpolate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.localAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.neg": [],
+  "Seven.Reduction.FourAction.plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.FourAction.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.J": [],
+  "Seven.Reduction.Kernel.L": [],
+  "Seven.Reduction.Kernel.LogTerm.prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.acts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.atNode": [],
+  "Seven.Reduction.Kernel.Spec.away": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.denom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.layer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.numerator": [],
+  "Seven.Reduction.Kernel.Spec.outside": [],
+  "Seven.Reduction.Kernel.Spec.outsideWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.staticPart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.staticZero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.Spec.summand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.T": [],
+  "Seven.Reduction.Kernel.UnitMatch.move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.UnitMatch.neg": [
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.UnitMatch.negPair": [],
+  "Seven.Reduction.Kernel.UnitMatch.prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.UnitMatch.reorder": [
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.V": [],
+  "Seven.Reduction.Kernel.Y": [],
+  "Seven.Reduction.Kernel.action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.acts0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.acts1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.acts2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.basic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.beside": [],
+  "Seven.Reduction.Kernel.close0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.close1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.close2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.conclude": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.dots0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.dots1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.dots2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.emitA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.emitB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.emitC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.emitMark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.evalProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.finiteR0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.finiteR1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.finiteR2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.finiteResult0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.finiteResult1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.finiteResult2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.firstOnly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.fourDots": [
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.fourWay": [
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.graded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.interpolate0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.interpolate1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.interpolate2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.kFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.keepLeft": [
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.keepRight": [
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.kept": [],
+  "Seven.Reduction.Kernel.loss02": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.loss11": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.loss22": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.missing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.moveOut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n00": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n01": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n02": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n03": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n10": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n11": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n12": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n13": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n20": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n21": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n22": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.n25": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.node": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.outProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.output": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.outsideFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.pack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.positiveUnit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.properL": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.result0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.result1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.result2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.rhs0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.rhs1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.rhs2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.right0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.right1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.right2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row00": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row01": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row03": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row10": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row12": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row13": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row20": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row21": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.row25": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.s00": [],
+  "Seven.Reduction.Kernel.s01": [],
+  "Seven.Reduction.Kernel.s02": [],
+  "Seven.Reduction.Kernel.s03": [],
+  "Seven.Reduction.Kernel.s10": [],
+  "Seven.Reduction.Kernel.s11": [],
+  "Seven.Reduction.Kernel.s12": [],
+  "Seven.Reduction.Kernel.s13": [],
+  "Seven.Reduction.Kernel.s20": [],
+  "Seven.Reduction.Kernel.s21": [],
+  "Seven.Reduction.Kernel.s22": [],
+  "Seven.Reduction.Kernel.s25": [],
+  "Seven.Reduction.Kernel.sampleIso": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.sector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.simplifyWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.smallUnit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.sumFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.target": [],
+  "Seven.Reduction.Kernel.termsA": [],
+  "Seven.Reduction.Kernel.termsB": [],
+  "Seven.Reduction.Kernel.termsC": [],
+  "Seven.Reduction.Kernel.tintedLeft": [],
+  "Seven.Reduction.Kernel.tintedPair": [
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.together": [],
+  "Seven.Reduction.Kernel.trim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.unitAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.unitL": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.unpack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.up": [],
+  "Seven.Reduction.Kernel.vFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.valid": [],
+  "Seven.Reduction.Kernel.vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.vanishPair": [
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.wrap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Kernel.wrapFour": [
+    "propext"
+  ],
+  "Seven.Reduction.Mark.both": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.box": [],
+  "Seven.Reduction.Mark.charged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.chargedFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.derive": [],
+  "Seven.Reduction.Mark.distribute": [],
+  "Seven.Reduction.Mark.enter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.foldFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.iff_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.jProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.jacobiStep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.leave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.leftSide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.negative": [],
+  "Seven.Reduction.Mark.paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.partitionByCharge": [],
+  "Seven.Reduction.Mark.raw": [],
+  "Seven.Reduction.Mark.rawSlices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.rebase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.reduceW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.rest": [],
+  "Seven.Reduction.Mark.shorten": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.start": [],
+  "Seven.Reduction.Mark.strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.stripDerivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.stripped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.strippedFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.swapBC": [],
+  "Seven.Reduction.Mark.swapCharge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.swapOrdinal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.tail": [],
+  "Seven.Reduction.Mark.thFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Mark.threshold": [],
+  "Seven.Reduction.Mark.unfoldW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Ordinary": [],
+  "Seven.Reduction.Wfold": [],
+  "Seven.Reduction.Wnode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.Wsource": [],
+  "Seven.Reduction.adjust": [],
+  "Seven.Reduction.afterGap": [],
+  "Seven.Reduction.again": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.anchor": [],
+  "Seven.Reduction.atGap": [],
+  "Seven.Reduction.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.before": [],
+  "Seven.Reduction.below": [],
+  "Seven.Reduction.belowCancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.belowZero": [],
+  "Seven.Reduction.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.collect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.delProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.deleteProduct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.deletedOriginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.deletion": [],
+  "Seven.Reduction.distributeGap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.eligibility": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.eligible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.eliminate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.eliminateThrough": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.ends": [],
+  "Seven.Reduction.energy": [],
+  "Seven.Reduction.energyFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.evaluate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.evaluateFold": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.extra": [],
+  "Seven.Reduction.factorBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.factorProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.fiber": [],
+  "Seven.Reduction.fiberFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.finalGap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.finishNode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.finiteAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.finiteBelow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.fixL": [],
+  "Seven.Reduction.fixedReduction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.foldEstimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.foldedAction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.found": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.fromAnchor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.gapCharge": [],
+  "Seven.Reduction.gapIso": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.gapLower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.gapProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.gapSign": [],
+  "Seven.Reduction.gapWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.gaps": [],
+  "Seven.Reduction.highOriginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.holes": [],
+  "Seven.Reduction.holesProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.index": [],
+  "Seven.Reduction.input": [],
+  "Seven.Reduction.inputRel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.inputSlice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.inverseEuler": [],
+  "Seven.Reduction.joined": [],
+  "Seven.Reduction.liftBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.liftW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.localPath": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.locate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.lowOriginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.nonneg": [],
+  "Seven.Reduction.off": [],
+  "Seven.Reduction.offset": [],
+  "Seven.Reduction.offsetRel": [],
+  "Seven.Reduction.ordinaryProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.original": [],
+  "Seven.Reduction.originalSlice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.outside": [],
+  "Seven.Reduction.outsideBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.packRanks": [
+    "propext"
+  ],
+  "Seven.Reduction.packSeries": [
+    "propext"
+  ],
+  "Seven.Reduction.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.part": [],
+  "Seven.Reduction.point": [],
+  "Seven.Reduction.positive": [],
+  "Seven.Reduction.positiveCancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.positives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.products": [],
+  "Seven.Reduction.ranks": [],
+  "Seven.Reduction.rayCharge": [],
+  "Seven.Reduction.rayProductProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.rays": [],
+  "Seven.Reduction.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.reciprocalProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.reduceGaps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.reduceSample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.reduced": [],
+  "Seven.Reduction.reducedProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.regroup": [],
+  "Seven.Reduction.regroupSign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.regroupWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.remove": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.retag": [],
+  "Seven.Reduction.sampleMatch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.sampleSlice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.sampled": [],
+  "Seven.Reduction.sampledFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.sampledIso": [],
+  "Seven.Reduction.sectionOf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.seriesStep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.sgn": [],
+  "Seven.Reduction.smaller": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.solveCharge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.sourceIso": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.sourceSlice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.splitIso": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.staircaseProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.sumProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.summands": [],
+  "Seven.Reduction.sums": [],
+  "Seven.Reduction.surviveProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.surviving": [],
+  "Seven.Reduction.tagged": [],
+  "Seven.Reduction.tailPacket": [],
+  "Seven.Reduction.tensorBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.toOriginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.total": [],
+  "Seven.Reduction.translateW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.trunc": [],
+  "Seven.Reduction.truncatedFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.unfoldSample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.ungroup": [],
+  "Seven.Reduction.unify": [],
+  "Seven.Reduction.uniqueSlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.unpack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.unwrap": [],
+  "Seven.Reduction.upper": [],
+  "Seven.Reduction.value": [],
+  "Seven.Reduction.valueProper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.values": [],
+  "Seven.Reduction.weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Reduction.wext": [],
+  "Seven.Reduction.wrap": [],
+  "Seven.Reduction.write": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.Below": [],
+  "Seven.Rows.Box.glueSplit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.Box.splitAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.Low": [],
+  "Seven.Rows.Pieces.atRow": [],
+  "Seven.Rows.Pieces.box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.Pieces.glue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.Pieces.mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.Pieces.splitGlue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.Pieces.weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.Tail": [],
+  "Seven.Rows.above": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.actual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.boxExists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.boxUnique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.canPush": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.cost": [],
+  "Seven.Rows.costEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.countLt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.cutExists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.cutoff": [],
+  "Seven.Rows.diagram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.down": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.extRow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.gain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.good": [],
+  "Seven.Rows.high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.hit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.hitCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.hitLow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.lenBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.lengthExists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.miss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.missHigh": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.negShift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.negWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.nextLow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.pack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.pop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.popPush": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.pushPop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.pushRow": [],
+  "Seven.Rows.raiseNeg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.rank": [],
+  "Seven.Rows.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.rectangle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.reduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.roundtrip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.route": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.routeBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.rowBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.series": [],
+  "Seven.Rows.shift": [],
+  "Seven.Rows.size": [],
+  "Seven.Rows.spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.staircase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.starRank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.starSize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.starStar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.threshold": [],
+  "Seven.Rows.totalStable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.unilateral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Rows.up": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Samples.depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Samples.interpolate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Samples.model": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Samples.preserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.bilateralReflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.bilateralTranslate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.color": [],
+  "Seven.Shift.eta": [],
+  "Seven.Shift.leftFirst": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.leftSecond": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.noEmpty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.opposite": [],
+  "Seven.Shift.pent": [],
+  "Seven.Shift.reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.rightCost": [],
+  "Seven.Shift.sectionShift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.shiftedWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.signs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.skip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Shift.term": [],
+  "Seven.Shift.tri": [],
+  "Seven.Shift.zeroAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Theta.Index": [],
+  "Seven.Theta.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Theta.fixedCharge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Theta.idx": [],
+  "Seven.Theta.lanes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Theta.val": [],
+  "Seven.Triple.atRank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.chart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.cover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.encode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.inject": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.intoHalf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.invol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.residue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Triple.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Closed": [],
+  "Seven.Wiring.Inputs.rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Key": [],
+  "Seven.Wiring.Port": [],
+  "Seven.Wiring.Split.D": [],
+  "Seven.Wiring.Split.F": [],
+  "Seven.Wiring.Split.H": [],
+  "Seven.Wiring.Split.cg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.color": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.f": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.fg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.g": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.gc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.get": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.gf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.glue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.gs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.label": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.mk": [],
+  "Seven.Wiring.Split.send": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.sg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.Split.tag": [],
+  "Seven.Wiring.Split.un": [],
+  "Seven.Wiring.Terms": [],
+  "Seven.Wiring.Wire.lift": [
+    "propext"
+  ],
+  "Seven.Wiring.appendClosed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.atom": [],
+  "Seven.Wiring.boundary": [],
+  "Seven.Wiring.bridge1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.bridge2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.bridge3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.c1": [],
+  "Seven.Wiring.c2": [],
+  "Seven.Wiring.c3": [],
+  "Seven.Wiring.close13": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.close2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.copies": [],
+  "Seven.Wiring.divide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.expand": [],
+  "Seven.Wiring.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.first": [],
+  "Seven.Wiring.firstMap": [
+    "propext"
+  ],
+  "Seven.Wiring.firstWire": [
+    "propext"
+  ],
+  "Seven.Wiring.halves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.labels13": [
+    "propext"
+  ],
+  "Seven.Wiring.labels2": [
+    "propext"
+  ],
+  "Seven.Wiring.markSlots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.negT13": [],
+  "Seven.Wiring.negT2": [],
+  "Seven.Wiring.opp1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.opp2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.portsFinite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.removeRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.repeats": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.rest1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.rest2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.rest3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.route1": [
+    "propext"
+  ],
+  "Seven.Wiring.route2": [
+    "propext"
+  ],
+  "Seven.Wiring.route3": [
+    "propext"
+  ],
+  "Seven.Wiring.row": [],
+  "Seven.Wiring.second": [],
+  "Seven.Wiring.secondMap": [
+    "propext"
+  ],
+  "Seven.Wiring.secondWire": [
+    "propext"
+  ],
+  "Seven.Wiring.shade": [],
+  "Seven.Wiring.tail13": [
+    "propext"
+  ],
+  "Seven.Wiring.tail2": [
+    "propext"
+  ],
+  "Seven.Wiring.u0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.u1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Wiring.u2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.T": [],
+  "Seven.Zero.a": [],
+  "Seven.Zero.cost0": [],
+  "Seven.Zero.cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.crossLow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.fromPop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.fromPush": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.go": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.low0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.moves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.pack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.pop0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.read": [],
+  "Seven.Zero.redo": [],
+  "Seven.Zero.s": [],
+  "Seven.Zero.spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.totalColor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.totalCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.Zero.undo": [],
+  "Seven.Zero.w": [],
+  "Seven.Zero.write": [],
+  "Seven.accum": [],
+  "Seven.boundarySign": [],
+  "Seven.constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.cubic1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.cubic1Node": [],
+  "Seven.cubic2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.cubic2Node": [],
+  "Seven.cubic3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.cubic3Node": [],
+  "Seven.cutoff0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.cutoff0Node": [],
+  "Seven.cutoff1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.cutoff1Node": [],
+  "Seven.cutoff2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.cutoff2Node": [],
+  "Seven.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.neg7": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.negneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.prefixCount": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.prim": [],
+  "Seven.primStep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.quartic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.quarticNode": [],
+  "Seven.repeatIn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.smallHalf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Seven.total": [],
+  "Seven.totalAdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

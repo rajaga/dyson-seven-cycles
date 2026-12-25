@@ -1,0 +1,2 @@
+'Seven.Shift.zeroAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Shift.noEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Seven.Labels.samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Labels.rows' does not depend on any axioms

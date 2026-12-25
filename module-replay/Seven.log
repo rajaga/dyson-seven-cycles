@@ -1,0 +1,7 @@
+'Seven.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Chart.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Chart.exactPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Chart.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Chart.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Chart.rankStep' depends on axioms: [propext, Classical.choice, Quot.sound]

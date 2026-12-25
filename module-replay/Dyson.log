@@ -1,0 +1,3 @@
+'Seven.Rows.pushPop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Rows.popPush' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Rows.gain' depends on axioms: [propext, Classical.choice, Quot.sound]

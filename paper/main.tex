@@ -1,0 +1,393 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=27mm]{geometry}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{155963}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea]{hyperref}
+\newtheorem{theorem}{Theorem}
+\allowdisplaybreaks
+\setlength{\emergencystretch}{2em}
+\title{\color{sea}Seven-cycles for Dyson rank from individual partitions}
+\author{Arun Rajagopalan\\[-1pt]\small Vidai Labs \quad
+\href{https://orcid.org/0000-0001-7245-0420}{\small ORCID 0000-0001-7245-0420}}
+\date{\small\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Given one partition of $7n+5$, how can one find six companions with the other rank residues?
+Watts previously constructed rank-advancing cycles by removing auxiliary labels. Here we arrange the boundary coefficients before matching. We construct three bijections by following alternating paths between signed rank cutoffs.
+A decreasing height implements theta interpolation on labelled objects.
+The choice of four nodes reduces the three differences to two integral cancellation formulas.
+Each path begins and ends with an ordinary partition, so no subsequent division of a multiple-copy bijection is needed.
+We also characterize the integral combinations available from these marked identities.
+\end{abstract}
+\section*{The problem and the construction}
+Dyson introduced rank to explain partition congruences \cite{dyson}.
+Atkin and Swinnerton-Dyer proved the rank equidistribution theorem \cite{asd}. Garvan \cite{garvan} later obtained a proof through rank generating functions and Hecke--Rogers series. The question here concerns the action on individual partitions.
+We address the seven-cycle part of Stanton's OPAC-001 \cite{stanton}.
+The distinction between counting and constructing matters here. Sorting each class and matching equal positions would require access to other members of the classes.
+
+Watts \cite{watts} gives ordinary rank-advancing cycles and algorithms for a successor and a predecessor. At modulus seven the fourteen labels occur in his intermediate signed bijections and are subsequently removed. His final cycle has length seven. We make no priority claim for pointwise evaluation or for assembling three maps by conjugation. Our alternative concerns the maps themselves. We arrange the boundary coefficients before matching, leaving one copy of each desired rank class. In particular, two paths share a final cancellation even though their starting cutoffs differ. The cycle in Section~8 makes no claim of global reversal under conjugation. Indeed a class-zero seed need not be self-conjugate.
+
+Our use of signed paths follows the involution principle \cite{gm}. For the partition move see Dyson's new symmetry \cite{dysons} and the treatment by Berkovich and Garvan \cite{bg}. The analytic interpolation basis is classical. In Rosengren \cite[Proposition 1.6.1]{ros}, take nome $Q$, nodes $t^{-b_j}$ and balancing parameter $t^\delta$. Section~2 explains how to replace interpolation by a terminating matching. We use neither rank equidistribution nor a table of orbit representatives as input.
+
+\begin{theorem}
+For every $N=7n+5$, $n\ge0$, there is a finite algorithm that takes a partition of $N$ and returns the next partition in a cycle of length seven. The rank (largest part minus length) advances by one modulo seven. The algorithm computes the cycle containing its input without enumerating the partitions of $N$ or finding a perfect matching on a rank class.
+\end{theorem}
+
+Fixing a deterministic parenthesization of the labelled compositions below, as in the companion program \texttt{code/direct.cjs}, specifies a concrete algorithm satisfying Theorem~1. Different choices can yield different cycles. Lean proves the cycle properties for a \texttt{noncomputable} variant using classical choice and proves the search guarantees for a single circuit with a correct boundary test. It does not certify individual JavaScript traces.
+
+\textbf{Strategy.} We match three differences of rank classes directly. Choosing the last set of nodes to be $(0,1,2,5)$ makes two of the three final cancellations identical at the level of words. Each difference requires only two marked identities with coefficient one. All auxiliary paths start at the supplied object. We make no claim of a short path or of a local move on a Ferrers diagram.
+
+Sections 1–5 construct the signed tools. Section 6 explains how the rank differences select integral combinations of marks. Section 7 gives two finite tables, and §8 specifies the algorithm for an arbitrary input. 
+
+\section{Conventions for reading the construction}
+
+A packet is a signed set with integer weight, bounded below and finite at each weight unless an extra index (charge) is being held fixed. Powers of $q$ translate weights and powers of $x$ record charge. Sums have disjoint labels, products have ordered slots, and integer coefficients are signed copies. Throughout, $\simeq$ specifies an opposite-sign matching of the left packet together with the negative of the right packet, at equal weight and at equal charge when $x$ is present. Zero means the empty set. In formulas describing indices, weights or literal relabellings we also use ordinary equality.
+
+
+\noindent\textbullet\quad Compose two matchings by identifying the intermediate copies with opposite signs and following alternating paths. A finite component with an endpoint is a path and its endpoints have opposite external signs. Ignore closed components. Keep spectator slots unchanged in a product. Distribute sums by remembering the choices. When collecting a finite template, order equal factors by their original positions and pair opposite copies of the same word in lexicographic label order. The objects in those slots pass unchanged.
+
+\noindent\textbullet\quad For a single leading signed object, shift and change sign to write the packet as $1+U$ with $U$ strictly positive in weight. Its reciprocal consists of ordered lists from $U$ with an extra sign per entry, restoring the inverse shift and sign. Transfer the head of a nonempty list to or from the separate $U$ slot. This cancels the product down to the empty list. Always reduce to the indicated unit model before taking a reciprocal. Two equivalent unit models have equivalent inverses by inserting both inverse pairs and composing.
+
+\noindent\textbullet\quad To mark a charge $l$ at $x=1$, take $|l|$ copies with the sign of $l$. Write $\partial$ for this operation. For a product, concatenate oriented unit steps for its charges. At each crossed edge pair opposite traversals in order, leaving the oriented steps from zero to the total charge. This implements the product rule. A charge-preserving matching transports marks.
+
+\textbf{Deterministic choices.} A label is a nested tuple of summand, copy and slot indices with its data. Use zero-based indices in displayed order, descending lists for partitions and sets, and insertion order for lists of decorations. Compare tuple entries recursively, integers numerically and strings by character code, with a proper prefix first. When types differ put integers before strings before tuples. Use stable ordering of identical slots. For §7 use the tuple (source, row, section if Euler, expanded choices, copy), ordering Euler before target and $B$ before $A$ in a choice. Use the displayed source order for target terms. At other compositions use port order, outside first, then links in construction order, with each sign list paired position by position. The executable fixes one nesting of intermediate compositions. Different fixed choices can give different cycles. No sorting of the partitions of $N$ is involved.
+
+Write $E(z)$ for distinct positive parts with sign by length and $P$ for ordinary partitions in $q$. In $E(q)P$ toggle the least occupied size between the distinct set and the partition (move out of the distinct set if present). This leaves just the empty pair. Put $D_i=[P]_i$, retaining weights congruent to $i$ modulo seven, and $D=D_5$. All section indices are cyclic.
+
+\section{Descent in place of interpolation}
+
+Put $t=q^7$, $Q=t^7$. Suppose the packets of charge $l$ have specified matchings
+\[ V_{l+d}\simeq (-1)^d t^{H+7l}V_l. \]
+Take integers $b_0<\cdots<b_{d-1}<b_0+7$ with $H-\sum b_i$ nonzero modulo seven. We will use node matchings to zero at $x=t^{-b_i}$, meaning weight changes by $-7b_i l$. The following precise convention also works when a raw evaluation is infinite.
+
+Choose $m$ with $\sum b_i<H+7m<\sum b_i+7$. Fold each charge $l=r+dn$, $m\le r<m+d$, to the literal copy
+\[ \widehat V_l=(-1)^{dn}t^{n(H+7r)+7d\binom n2} V_r. \]
+Here $\binom n2=n(n-1)/2$ also for negative integers. Compose $|n|$ shifts at fixed charge. The folded family is finite at each node weight by quadratic growth. We require node matchings \textbf{on this family}. It suffices to match each charge to a reduced model whose union at the node is locally finite and matched to zero. Compose at fixed charge first, then unite those endpoint matchings. Intermediate models need only be finite at the fixed charge and weight.
+
+Set $b_d=b_0+7$, $\rho=(H+7m-\sum b_i)/7$. Starting with $\alpha_m=0$, give $\alpha$ successive slopes
+\[ \alpha_{m+i+1}-\alpha_{m+i}=b_i+\rho(b_{i+1}-b_i),\qquad 0\le i<d, \]
+extending slopes by adding seven every $d$ steps. Their first sum is $H+7m$, so $\alpha_{l+d}=\alpha_l+H+7l$. The slopes strictly increase and straddle $b_i$ at $r=m+i$. Hence $\alpha_l-b_i l$ has its unique minimum there.
+
+Match the anchor objects of weight $w$ and charge $r=m+i$ in increasing integer height $w-7\alpha_r$. Heights are bounded below on the finite set of anchors and unchanged by literal folding. At node weight $w-7b_i r$, every other charge $l$ has height
+\[ w-7b_i r-7(\alpha_l-b_i l)<w-7\alpha_r. \]
+Give those objects their already constructed anchor mates, translated back to charge $l$. Alternate the node matching and these lower mates from each object of charge $r$. The only endpoints are at $r$, with opposite signs. This finishes the induction. Unfold by composition to obtain $V_l\simeq0$ for every $l$. There is no choice of a mate based on the number of unmatched objects at $r$.
+
+\textbf{Quantitative form.} Write $\delta=H+7m-\sum b_i$ and $\epsilon=\min(\delta,7-\delta)$. Each step away from $r=m+i$ increases $7(\alpha_l-b_i l)$ by at least $\epsilon$. For the first step on each side this follows from the two adjacent gaps between distinct integral nodes, each at least one, including the gap across the period. Later steps have at least the same increase by monotonicity. If $h_*$ is any common lower bound for anchor heights, a call at height $h$ therefore has at most $\lfloor(h-h_*)/\epsilon\rfloor$ nested lower calls on one branch. This is a bound on recursion depth, not on the number of alternating steps.
+
+This descent argument also holds for any integer period $M\ge2$ on replacing seven by $M$ throughout §2 and taking $t=q^M$. No primality assumption was used in this section. The later packet identities are specific to the problem at hand.
+
+\section{Basic packets and two short applications}
+
+Write $\tau(j)=\binom j2$. The Jacobi matching is
+\[ J(x;z)=\prod_{h\ge0}(1-xz^h)\prod_{h\ge1}(1-z^h/x)E(z)
+ \simeq\sum_{j\in\mathbb Z}(-1)^j z^{\tau(j)}x^j. \]
+For the first two factors use Wright's staircase and rectangle bijection~\cite{wright}. From the first two distinct sets of lengths $u,v$ remove staircases starting at zero and one, of total weight $\tau(u-v)+uv$. Attach the remainders to the right of a rectangle of height $u$ and width $v$ and, transposed, below it. At fixed $j=u-v$ recover the largest fitting rectangle of that difference, allowing a zero side. Maximality says the next row has length at most $v$. Toggle the resulting partition against the third set as in §1. Specializing $J(q^2;q^3)$ gives $E(q)\simeq\sum_n(-1)^n q^{p_n}$, $p_n=n(3n+1)/2$.
+
+Use $j(x)=J(x;Q)/E(Q)^3$. Index translation and reflection give
+\[ j(Qx)\simeq-x^{-1}j(x),\qquad j(1/x)\simeq-x^{-1}j(x). \]
+At 1 toggle the zero factor. With a mark only a mark on that factor survives, so $\partial j(x)\simeq-1$. Write
+\[ j(t^i)\simeq q^{g(i)}X_i,\quad g(i)=i(7-i)/2,\quad
+ (X_0,\ldots,X_6)=(0,X,Y,Z,Z,Y,X),\quad X_{i+7}=-X_i. \]
+Use the product models at indices 1,2,3 shifted by $-g(i)$ for $X,Y,Z$. Each has a single positive leading object. Products of $d$ factors $j(t^a x)$ have the shifts of §2 with $H=\sum a$ by translating all indices. They are locally finite at every node by the quadratic Jacobi weights. A node can be moved by seven using the same shifts.
+
+\textbf{Quartic matching.} Put $U_r=q^{r^2}j(t^r x)j(t^{-r}x)$. Apply §2 to
+\[ X^2 U_2-Y^2 U_1+XZ U_0 \]
+with $H=0$, nodes $b=-1,0$. At $x=t^s$ omit the common shift $2g(s)$ to get $X_{s+r}X_{s-r}$ for $U_r$. For $s=0,1$ the triples in order $r=0,1,2$ are $(0,-X^2,-Y^2)$ and $(X^2,0,-ZX)$. Cancel equal words. Now evaluate the resulting charge matchings at $s=3$, with triple $(Z^2,ZY,YX)$. This constructs
+\[ C\simeq A+B,\qquad A=X^3Y,\quad B=XZ^3,\quad C=Y^3Z. \]
+On taking generating functions this is the level-seven Klein quartic relation, also obtained by Ramanujan~\cite[Eq.~(1.1)]{hl}. At argument $t=q^7$ their theta functions satisfy $(a,b,c)=(-X,Y,Z)$ up to a common factor. The two-node interpolation above is the packet counterpart of the Weierstrass three-term theta identity~\cite[Eq.~(1.12) and Exercise~1.6.2]{ros}.
+
+Here $B$ denotes the packet $XZ^3$ throughout, and $\tau$ is the triangular exponent.
+
+\textbf{Marked matching.} Define $\ell_i=(\partial j(t^i x))/j(t^i)$ for $7\nmid i$. The two index moves give $\ell_{i+7}\simeq\ell_i-1$, $\ell_{-i}\simeq1-\ell_i$. For $i=1,2,3$ take $a=t^i$. Construct
+\[ j(ax)^3\simeq
+ \frac{j(a)^2 j(a^3x)j(ax)j(x/a)}{j(a^3)j(a^{-1})}
+ +\frac{j(a^2)^2 j(x)j(ax)j(a^2x)}{j(a^3)j(a)}. \]
+Use §2 on the difference with $H=3i$, nodes $0,i,3i$ reduced modulo seven and sorted. The discrepancy is $-i$ modulo seven. At $1$ the second term toggles away and the first cancels its denominators. At $a^{-1}$ every term toggles away. At $a^{-3}$ the first term toggles away and reflection makes the other two sides both $-a^{-6}j(a^2)^3$. Mark at 1 and cancel $j(a)^3$. The first term gives $\ell_{3i}+\ell_i+\ell_{-i}$, the second gives $f_i=-j(a^2)^3/(j(a)^3 j(a^3))$. Thus
+\[ 3\ell_1-\ell_3\simeq1+f_1,\quad
+ \ell_1+3\ell_2\simeq1+f_2,\quad
+ -\ell_2+3\ell_3\simeq f_3,\]\[
+ (f_1,f_2,f_3)\simeq(-Y^3/(X^3Z),-Z^3/(Y^3X),X^3/(Z^3Y)). \]
+Keep these three signed matchings separately, in the order displayed. In §6 only the sums of the first and third or of the second and third will be needed.
+
+\section{Rank cutoffs and the four-charge shift}
+
+The rank is largest part minus length, zero for the empty partition. Let $\phi_a$ be the part of $D$ of rank at most $a$. Let $\Gamma_a$ be $\phi_a$ for $a<0$ and negative copies of ranks greater than $a$ for $a\ge0$. Put $S_k=\sum_l \Gamma_{k+7l}$. These are finite at fixed size by the rank bound. Conjugation matches $\Gamma_{-1-a}$ to $-\Gamma_a$.
+
+For $m\ge1$ let $G_m$ contain all partitions of rank at least $m$. From a partition of length $h$ and rank at most $m+2$, subtract one from each part, discard zeros and prepend $h+m+1$. The old largest part after subtraction is at most the new first part. The output has rank at least $m$. Remove its first part $M$, pad to length $M-m-1$ and add one to every entry to invert. This gives $G_m\simeq q^{m+1}(P-G_{m+3})$ by cancellation of the excluded objects. Iteration terminates at fixed weight. For $a\ge0$ subtract $G_{a+1}$ from $P$ and for $a<0$ conjugate to $G_{-a}$. After sectioning these give respectively the nonnegative-index part and the negative of the strictly negative-index part of
+\[ P\sum_{n\in\mathbb Z}(-1)^n q^{p_n+an}. \]
+For $a=k+7l$, $k=0,1,2$, the whole packet cancels in section five. If $3\mid 2a+1$ reflect $n$ to $-n-(2a+1)/3$. Otherwise write $2a+1=6d+\varepsilon$, $\varepsilon\in\{1,-1\}$. Set $m=\varepsilon(n+d)$, so $n=\varepsilon m-d$. Then
+\[
+ p_n+an=p_m-\frac{a(a+1)}6,\qquad (-1)^n=(-1)^d(-1)^m.
+\]
+Indeed $6n+2a+1=\varepsilon(6m+1)$. The executable uses index $-m$ for its equivalent convention $r(3r-1)/2$. The result is $(-1)^d q^{-a(a+1)/6}P E(q)$ by §3. The empty pair could survive in section five only if $(2a+1)^2\equiv1-24\cdot5\equiv0\bmod7$, excluded here. Consequently at each fixed $l$
+\[ u_l=\phi_{k+7l}\simeq\left[P\sum_{n\ge0}(-1)^n q^{p_n+(k+7l)n}\right]_5. \]
+
+Set $s=10-k$, $H=21-s$, $\eta_b=(k-3)b-2b^2$, $c_b=(-1)^b q^{p_b+kb}D_{5-\eta_b}$. Match
+\[ Q^l u_l+t^s u_{l-3}\simeq\sum_{b=0}^6 c_b t^{s-3b+bl}. \]
+Indeed index $n$ on the first side's first summand matches $n+7$ on its second since $p_{n+7}-p_n=21n+77$. Keep indices zero through six on the second, using $p_b+kb-\eta_b=7b(b+1)/2$.
+
+Set $F=\sum_l u_l x^l$, $W=J(x;t)F/E(t)^3$. Convolve the last \textbf{completed} matching with $J(Qx;t)/E(t)^3$. At fixed total charge reflect the Jacobi index $j$ to $1-2(7-b)-j$ on the right, adjusting $l$ to keep the total. This preserves $\tau(j)+(7-b)j$ and reverses sign. On the left use $J(Qx;t)\simeq-t^{-21}x^{-7}J(x;t)$ on the second term. This gives
+\[ W(Qx)\simeq t^{-H}x^{-4}W(x),\qquad W_{l+4}\simeq t^{H+7l}W_l. \]
+The two endpoints of the completed cutoff matching have nonnegative weights up to linear shifts in $l$, so the quadratic Jacobi cost ensures finiteness at fixed total charge. One must finish the index-$n$ paths for each $l$ first. Their internal terms need no uniform lower bound in $l$.
+
+\section{Evaluations with finite paths}
+
+For each $0\le b\le6$ we construct on folded charges
+\[ \widehat W(t^{-b})\simeq q^{\eta_b}D_{5-\eta_b}. \]
+Write $L$ for the total charge, $v$ for the index in $F$, and $j=L-v$ for the Jacobi charge. The cutoff depends on $v$, not on $L$. For the nodes used in §6 the anchors are $0,1,2,3$. To evaluate another node use the same fold. Write $L=r+4d$ with $0\le r<4$. At each fixed $L$ and original weight use the following path:
+\[
+\widehat W_L=t^{d(H+7r)+28\binom d2} W_r
+\ \longleftrightarrow\ W_L
+\ \longleftrightarrow\ \mathcal P_{L,b}.
+\]
+The first matching composes $|d|$ shifts from §4 in the required direction. The second is the reduction below. First finish the alternating paths between the two outer packets at fixed $L$. Only then combine their endpoints over $L$, adding weight $-7bL$. An implementation may trace these paths on demand.
+
+Keep the actual cutoff if $v<0$. If $v\ge0$ expand $u_v$ by §4. For $0\le n\le b$, the section of the ordinary partition is independent of $v$ because $7vn$ is divisible by seven. Regard $v$ as the multiplicity of $t^nx$. Transfer one copy to or from the distinct factor $1-t^nx$ in the Jacobi product. This preserves $L$. It leaves $v=0$ and that factor deleted. At fixed $L$, increasing $v$ forces $j=L-v$ towards minus infinity, and the staircases cost at least $7\tau(j)$.
+
+The reduced packet $\mathcal P_{L,b}$ has three families. The inverse lists for $E(t)^3$ are common spectators.
+
+
+\noindent(1) For $v<0$ use the Jacobi sum and the actual rank cutoff. The partition size is at least $-k-7v+1$, the extra cost $-7bv$ is nonnegative, and $7(\tau(j)-bj)$ grows quadratically.
+
+\noindent(2) For $v\ge0,\ n>b$ use the Jacobi sum and the ordinary partition in section $5-p_n-kn$. The remaining cost is $p_n+kn+7(n-b)v+7(\tau(j)-bj)$. The coefficient of $v$ is at least seven.
+
+\noindent(3) For $0\le n\le b$ use the deleted-factor product at $v=0$. At the node only finitely many distinct factors have nonpositive weight. All remaining positive sizes have bounded multiplicity of colors.
+
+These bounds make the union of reduced packets finite at each node weight. Reflect $j$ to $2b+1-j$ in the first two families, leaving $v$ fixed. This may change $L$, which explains the order of the operations.
+
+
+\noindent\textbullet\quad In the deleted-factor products the finitely many nonpositive weights cause no difficulty. If $n\ne b$ toggle the remaining zero factor. For $n=b$ complement the choices at negative weights by $1-t^{-d}=-t^{-d}(1-t^d)$ for $1\le d\le b$. The remaining product gives three copies of $E(t)$, as the inverse-$x$ factors start at $b+1$. Cancel their inverses. The shift and sign are $(-1)^b t^{-b(b+1)/2}$, giving the stated sample with $c_b$.
+
+To mark at 1 use the fixed-charge splitting
+\[ W\simeq D\frac{J(x;t)}{(1-x)E(t)^3}
+ +\frac{J(x;t)}{E(t)^3}\sum_l \Gamma_{k+7l}x^l. \]
+This uses inclusion of the excluded ranks and the same multiplicity toggle at zero. Both reduced families are finite per weight at 1. For the first exchange the two positive indexed sets carrying charges $+1,-1$ to reverse marks. For the second only a mark on the zero factor survives. Thus $\partial\widehat W\simeq-S_k$. In both calculations compose the fold in reverse with the reduction at each fixed charge, as prescribed in §2. No union of raw evaluations of $F$ is required.
+
+\section{From marks to three packets}
+
+Choose $I_0=I_1=(0,1,2,3)$ and $I_2=(0,1,2,5)$. Write $I=I_k$ and $\delta=H-\sum I$, respectively $5,6,5$. For $b\in I$ let $A_b$ be $I$ with $b$ removed and one further entry $\delta+b$ appended, retaining repeats. Define
+\[ K_b(x)=\prod_{a\in A_b}\frac{j(t^a x)}{j(t^{a-b})}. \]
+All denominators are shifted units. Each product has index sum $H$. At node $c\ne b$ toggle the zero factor and at $b$ use the list transfers. Apply §2 to the difference to construct, charge by charge,
+\[ \widehat W(x)\simeq\sum_{b\in I} q^{\eta_b}D_{5-\eta_b}K_b(x). \]
+Here the folded part already has literal shifts. For the other terms use their charge shifts and the locally finite evaluation. Both endpoints admit marks at 1.
+
+\subsection{The unscaled marked relations}
+
+Mark once. For $b=0$ the matching gives $D\sum_{a\in A_0}\ell_a$. At $b\ne0$ the mark must be on $j(x)$ and contributes a minus sign. For $(k,b)=(0,2),(1,1),(2,2)$ the extra entry $\delta+b=7$ gives a second zero factor $j(Qx)$. Every marked term in those cases cancels. At the designated node the extra factor is a unit. For all the other nonzero nodes the shift $\sum_{a\in A_b}(g(a)-g(a-b))=-\eta_b$ cancels the sample shift. Their contributions are
+\[ -D_{5-\eta_b}\frac{\prod_{a\in A_b,\ a\ne0}X_a}{\prod_{a\in A_b} X_{a-b}}. \]
+Put $P_*=D_3 Z/(XY)$, $Q_*=D_4 X/(YZ)$ and $R_*=D_1 Y/(XZ)$. The following table gives the three terms for nonzero $b$ in increasing order, followed by the contribution of the marks at zero divided by the common slot $D$ (that is, with this spectator omitted).
+
+\begin{center}\begin{tabular}{ccccc}\hline
+ $k$  &  $A_0$  &  nonzero nodes  &  terms  &  mark slots \\
+0 & $1,2,3,5$ & $1,2,3$ & $P_*,0,-Q_*$ & $\ell_1+\ell_3$\\
+1 & $1,2,3,6$ & $1,2,3$ & $0,P_*,-R_*$ & $\ell_2+\ell_3$\\
+2 & $1,2,5,5$ & $1,2,5$ & $R_*,0,-Q_*$ & $\ell_1-\ell_2$\\\hline\end{tabular}\end{center}
+
+Use $\ell_{7-i}\simeq-\ell_i$. The repeated $5$ in the last row is essential. For example, at $k=2,b=5$, the numerator has indices $1,2,10$ and the denominator $-5,-4,-3,5$. Including the leading minus sign gives $-X/(YZ)$ and the partition slot is $D_4$.
+
+Thus the entire right column times $D$, plus the three terms of that row, matches $-S_k$. Subtracting rows 1 and 2 from row 0 already gives the auxiliary matching $S_0-S_1-S_2\simeq0$. This uses neither the marked cubic relations nor the Euler dissection.
+
+\subsection{Direct differences}
+
+Let $\mathcal R_r$ be the partitions in $D$ of rank $r$ modulo seven. Conjugation gives $S_6\simeq-S_0$ and $S_3\simeq0$, by pairing index $a$ with $-1-a$. Comparing adjacent cutoffs leaves exact rank $j$ in $\Gamma_j-\Gamma_{j-1}$ for $j\ne0$. At zero add $D$ to cancel the two negative tails. Hence
+\[ \mathcal R_0\simeq D+2S_0,\quad \mathcal R_1\simeq S_1-S_0,\quad
+\mathcal R_2\simeq S_2-S_1,\quad \mathcal R_3\simeq -S_2. \]
+In particular the auxiliary matching above gives a bijection of classes 1 and 3 even before the final cancellation.
+
+Write $\Delta_r=\mathcal R_0-\mathcal R_r$. These require $D+\sum_k d_kS_k$ with the following small integer vectors. The last column lists the sum of the corresponding nonzero-node terms.
+
+\begin{center}\begin{tabular}{cccc}\hline
+ $r$  &  $d$  &  combined marks  &  terms \\
+1 & $(3,-1,0)$ & $3\ell_1-\ell_2+2\ell_3$ & $2P_*-3Q_*+R_*$\\
+2 & $(2,1,-1)$ & $\ell_1+2\ell_2+3\ell_3$ & $3P_*-Q_*-2R_*$\\
+3 & $(2,0,1)$ & $3\ell_1-\ell_2+2\ell_3$ & $2P_*-3Q_*+R_*$\\\hline\end{tabular}\end{center}
+
+For rows 1 and 3 add marked relations 1 and 3 from §3. For row 2 add relations 2 and 3. Their left sides are exactly the combined marks and their right sides are $1+f_1+f_3$ or $1+f_2+f_3$. This single constant cancels the single $D$ in the rank difference. In particular, we never divide a signed matching by an integer.
+
+Put $(m_0,\ldots,m_6)=(Z^2,YZ,Y^2,XZ,XY,X^2Y^2Z^2,X^2)$ and $z_i=D_i/m_i$. Multiplying by $XYZ$ turns $P_*,Q_*,R_*$ into $Bz_3,Az_4,Cz_1$, respectively. Multiplying $Df_i$ by $XYZ$ gives $(-C^2,-B^2,A^2)_i z_5$. We have constructed $-XYZ\Delta_r\simeq T_r$, where
+\[\begin{aligned}
+ T_1=T_3&=(-C^2+A^2)z_5+2Bz_3-3Az_4+Cz_1,\\
+ T_2&=(-B^2+A^2)z_5+3Bz_3-Az_4-2Cz_1 .
+\end{aligned}\]
+The two occurrences of the same target retain their own input paths.
+
+\subsection{Why the integers work}
+
+Here is a way to find the two combinations systematically. It also gives a criterion for reusing the construction. Start with arbitrary signed copies $d_0,d_1,d_2$ of the three unscaled rows. Put
+\[ s=d_0+d_2,\qquad t_*=d_1-d_2. \]
+The mark vector is $(s,t_*,s+t_*)$. The nonzero-node sum is $(s+t_*)P_*-sQ_*-t_*R_*$. Thus changing $d$ by a multiple of $(1,-1,-1)$ makes no change in either. This is the reason for choosing the repeated index in $A_0$ when $k=2$.
+
+To express the mark vector by signed copies of the three cubic rows in §3, the third multiplicity must equal the sum of the first two. Indeed, subtract the first and second coordinates from the third in each cubic row to obtain $-4,-4,4$. Writing the multiplicities as $x,y,x+y$ now gives
+\[ 3x+y=s,\qquad -x+2y=t_*,\qquad
+x=(2s-t_*)/7,\quad y=(s+3t_*)/7. \]
+Consequently an integral solution exists precisely when $3d_0+2d_1+d_2$ is divisible by seven. To see sufficiency put $c=(3s+2t_*)/7$. Then $x=3c-s-t_*$ and $y=s+t_*-2c$. Necessity follows from $x+y=c$. These divisions only compute multiplicities in a finite template. No set of matched objects is divided.
+
+For any such input the construction below matches $cD+\sum d_k S_k$ to zero. After multiplying by $XYZ$ the target is $xT_1+yT_2$, by the displayed expressions for the mark vector and node sum. In particular the three differences above use $(x,y)=(1,0),(0,1),(1,0)$. Choosing the differences first avoids an extra factor of seven. The criterion characterizes this specific combination of cubic rows.
+
+\section{The final matching}
+
+First construct Ramanujan's seven-dissection of Euler's product~\cite[Ch.~19, Entry~17(v), p.~303]{berndt} in the following section notation
+\[ ([E(q)]_i)_{i=0}^6\simeq q^2 E(Q)\,(Y/X,-Z/Y,-1,0,0,X/Z,0). \]
+We use a signed version of the quintuple product identity~\cite{cooper}. In $J(x;Q)J(Qx^2;Q^2)$ fix total charge $r$, and write the indices as $r-2v,v$. The sign is $(-1)^{r-v}$ and the exponent of $Q$ is $\tau(r)+3v^2+(1-2r)v$. For $r=3n+2$ reflect $v$ to $2n+1-v$. For $r=3n,3n+1$ set $v=n+j$. The residual $3j^2\pm j$ gives $E(Q^2)$ by §3. Cancel that factor to obtain
+\[ \frac{J(x;Q)J(Qx^2;Q^2)}{E(Q^2)}
+ \simeq\sum_n Q^{n(3n-1)/2}x^{3n}(1-xQ^n). \]
+Set $x=-t^a$, $a=1,2,3$, reversing signs at odd charge, and call the result $V_a$. Multiply by $J(t^a;Q)$. In opposite factors $(1-y)(1+y)$ cancel the two single choices and keep the empty and double choices. Their squared weights give the even indexed factors of $J(t^{2a};Q)$, and $J(Qt^{2a};Q^2)/E(Q^2)$ supplies the odd ones. Thus $V_a J(t^a;Q)\simeq E(Q)J(t^{2a};Q)$. All substitutions are locally finite by quadratic costs. In Euler's sum with exponents $m(3m-1)/2$ take $m=7n+a-1,-7n-a-1$ for each $a$. These pairs give $V_1,-qV_2,q^5 V_3$, respectively. The remaining $m=7n-1$ gives $-q^2 E(Q)$. Use the index rules of §3 to get the displayed sections.
+
+For $1\le i\le6$ toggle the least occupied part in section $i$ of $E(q)P$. The empty pair is absent. Split by the residue of the distinct set, apply the preceding section maps and strip $q^2 E(Q)$. This matches
+\[ (Y/X)D_i-(Z/Y)D_{i-1}-D_{i-2}+(X/Z)D_{i-5}\simeq0. \]
+Insert $D_i\simeq m_i z_i$ and scale the rows in order by
+$XY,XZ,1/(YZ),YZ,1/(XZ),1/(XY)$.
+This gives six packets matched to zero, namely
+\[\begin{aligned}
+R_1&=Cz_1-Bz_0-Az_6+Az_3,\\
+R_2&=Cz_2-Bz_1-Bz_0+Az_4,\\
+R_3&=z_3-z_2-z_1+Az_5,\\
+R_4&=Cz_4-Bz_3-Cz_2+Az_6,\\
+R_5&=Cz_5-z_4-z_3+z_0,\\
+R_6&=z_6-Bz_5-z_4+z_1 .
+\end{aligned}\]
+
+Only two combinations are needed:
+\[ T_1,T_3 \simeq -R_2-R_4-BR_5+AR_6,\qquad
+T_2\simeq -R_1+CR_3-R_4-BR_5. \]
+To verify by hand, collect the slots before replacing $C$. The first right side becomes
+\[ (B+A)z_1+2Bz_3-(2A+C-B)z_4-(BC+AB)z_5 . \]
+The second becomes
+\[ -2Cz_1+(-A+C+2B)z_3+(-C+B)z_4+(AC-BC)z_5 . \]
+Use the quartic matching $C\simeq A+B$ in each slot, left to right. Distribute, move $A$ slots before $B$ slots stably and keep $z_i$ last. Pair opposite occurrences of each word in the difference of the target and its selected right side. The slot contents pass unchanged. There are 16, 17 and 16 pairs respectively before collecting repeated words. Appendix~\ref{app:pairs} gives every pair, with the two mixed terms in $C^2$ kept separate.
+
+\paragraph{Why the final paths end.}
+Fix the weight and, until an endpoint map has been constructed, every charge held fixed in the corresponding reduction. In a product of packets bounded below and finite at each weight, the lower bounds for the other slots give an upper bound for the weight in any one slot. Hence the product is finite at the prescribed weight. Apply this argument to the finitely many intermediate packets of each row, retaining the slot and copy labels. In particular, when expanding $C^2$, first apply the quartic matching with the second slot held fixed. In the intermediate packet $(A+B)C$, the two labelled summands again satisfy the same bounds. Apply the matching to the second slot in each summand. The four resulting blocks are $AA,AB,BA,BB$. The stable permutation of $BA$ to $AB$ retains its source label.
+
+For a node evaluation, first finish the inner paths at fixed charge as in Sections~2 and~5. The height bound in Section~2 terminates the nested calls, and the quadratic bound leaves finitely many charges for the folded endpoints at a fixed node weight. Only these endpoints enter the next composition. In particular, we never take a union of all the internal vertices of the raw evaluations.
+
+At each composition an identified internal vertex has one edge from each matching. An external vertex has degree one. A first repeated vertex on an alternating walk from an external vertex would create a cycle with an entering edge, impossible at degree at most two. The component is finite by the preceding bounds, so the walk ends at a second external vertex. Traversing it backwards inverts the map. This argument applies at each slot replacement and to the final composition of the rows. It requires no weight decrease along a single edge.
+
+Compose with the Euler matchings. Each $T_r$ is now matched to zero. Strip $XYZ$ using the list transfers of §1. The result matches $\Delta_r$ to zero. Since its positive and negative sides are ordinary partitions in the two specified classes, this is a genuine bijection $g_r:\mathcal R_0\to\mathcal R_r$.
+
+\section{Computing the cycle of one partition}
+
+Here are explicit instructions for the boundary of each $g_r$. Use the internal packets $S_0,-S_6,D,S_{r-1},-S_r$ in this order. Represent the second by another $S_0$ using conjugation. For $r=3$ match the last packet internally by conjugation. Match all other slots by §§6–7.
+
+At the other end of these paths use the adjacent-cutoff matching of §6 with indices $j$ of residue zero or $r$. At nonzero $j$ pair common ranks in the two adjacent cutoffs by identity. An external exact rank $j>0$ enters the cutoff at $j-1$ and an exact rank $j<0$ enters at $j$. At zero, rank zero enters $D$. Other partitions in that copy of $D$ meet the cutoff at zero for positive rank and at $-1$ for negative rank. Conjugate on entry and exit at the second slot. Follow the two matchings alternately. Finiteness and the opposite signs of the external endpoints give the forward and inverse algorithms.
+
+Given a partition $\lambda$ of rank residue $s$, conjugate it first if $s>3$. With $r=\min(s,7-s)$, use $g_r^{-1}$ if $r>0$ to find the unique class-zero representative $p$. Set $a=g_1(p), b=g_2(p), c=g_3(p)$. The cycle is
+\[ (p,a,b,c,c',b',a'), \]
+with primes denoting conjugation. Its entry at zero-based position $s$ is $\lambda$. Return the entry at position $s+1$ modulo seven. Each entry recovers the same $p$, so applying this rule seven times returns to the input. No earlier return is possible because the rank residues are distinct. For instance, size five gives
+\[ ((3,1,1),(3,2),(4,1),(1,1,1,1,1),(5),(2,1,1,1),(2,2,1)). \]
+
+The ranks here are $0,1,2,-4,4,-2,-1$, respectively, so the residues advance from zero through six even at $n=0$.
+
+No step requires deciding the size of a rank class. The choices in the construction involve only auxiliary labelled objects. The termination argument gives no practical upper bound on the lengths of these paths.
+
+\section*{Verification and provenance}
+The companion implementation uses labelled paths and finite-precision JavaScript arithmetic. Its tests at sizes 5, 12 and 19 concern individual inputs and recorded traces. The proof above concerns the mathematical algorithm with unbounded resources.
+
+\paragraph{Formal scope.}
+The formalization uses Lean~\cite{lean}. The development defines partitions as finite Ferrers diagrams and proves both round trips to the row representation. Its signed paths, descent, rank cutoffs and final wiring yield a seven-cycle on diagrams of every size $7n+5$. In the namespace \texttt{Seven.Dyson}, \texttt{sevenCycle} gives the return criterion $7\mid k$, and \texttt{exactlyOnce} gives the unique iterate among $0,\ldots,6$ with any prescribed residue. The maps in \texttt{equidistribution} have proved inverse laws. The theorem \texttt{sameOrbit} relates them to the cycle on the input diagram.
+
+\paragraph{Choice of local matchings.}
+Lean uses a variant of the proof. In Section~4 it uses Dyson moves for the bilateral pentagonal cancellation. In Section~7 it uses a direct reflection of the series indices in the Euler calculation. It keeps the signed packet for the reciprocal of $XYZ$ together with the negative marked zero-index Jacobi factor. The companion proof notes describe the normalization and the maps. These choices can change the individual cycles.
+
+\paragraph{Computational scope.}
+The function \texttt{Seven.Circuit.search} follows local moves with a step budget. Given a correct boundary test, the theorems \texttt{localExit} and \texttt{successful} prove eventual success and agreement with the unique endpoint. The mathematical construction uses classical choice. Lean does not certify executable extraction, the resource use of the program, or agreement of individual JavaScript traces with the formal maps.
+
+
+\paragraph{AI assistance.} Arun Rajagopalan, the sole human author, developed the initial approach with Claude. Kimi assisted with literature searches. GLM, DeepSeek and Gemini provided AI reviews of the manuscript and selected proof materials. Codex assisted with the subsequent mathematical development, implementation, exposition and Lean formalization. This history does not establish priority.
+
+\clearpage
+\begin{thebibliography}{14}
+\bibitem{dyson} F. J. Dyson, Some guesses in the theory of partitions, Eureka 8 (1944), 10--15.
+\bibitem{asd} A. O. L. Atkin and H. P. F. Swinnerton-Dyer, Some properties of partitions, Proc. London Math. Soc. (3) 4 (1954), 84--106. \href{https://doi.org/10.1112/plms/s3-4.1.84}{DOI}.
+\bibitem{stanton} D. Stanton, \href{https://realopacblog.wordpress.com/2019/09/02/rankcrank/}{OPAC-001, rank and crank}, 2019.
+\bibitem{watts} S. Watts, OPAC-001, \href{https://github.com/SimonRJ/opac-001/blob/2cffe2d59c22633144c33133a8312536baaf914c/OPAC-001/manuscript/main.tex}{working manuscript at 2cffe2d}, especially the signed construction and pointwise port removal. See also the \href{https://github.com/SimonRJ/opac-001/tree/c57b5e6c4a1ef43f084c228c8898a5c24d64cfef}{earlier repository snapshot c57b5e6} for conjugation and rank maps.
+\bibitem{gm} A. M. Garsia and S. C. Milne, A Rogers--Ramanujan bijection, J. Combin. Theory Ser. A 31 (1981), 289--339.
+\bibitem{dysons} F. J. Dyson, \href{https://doi.org/10.1016/S0021-9800(69)80006-2}{A new symmetry of partitions}, J. Combin. Theory 7 (1969), 56--61.
+\bibitem{garvan} F. G. Garvan, \href{https://doi.org/10.1007/s11139-021-00530-8}{A new approach to the Dyson rank conjectures}, Ramanujan J. 61 (2023), 545--566.
+\bibitem{bg} A. Berkovich and F. G. Garvan, Some observations on Dyson's new symmetries of partitions, \href{https://arxiv.org/abs/math/0203111}{arXiv:math/0203111}.
+\bibitem{ros} H. Rosengren, Elliptic hypergeometric functions, \href{https://arxiv.org/abs/1608.06161}{arXiv:1608.06161}.
+\bibitem{wright} E. M. Wright, \href{https://doi.org/10.1112/jlms/s1-40.1.55}{An enumerative proof of an identity of Jacobi}, J. London Math. Soc. 40 (1965), 55--57.
+\bibitem{hl} T. Huber and D. Lara, Differential equations for septic theta functions, \href{https://arxiv.org/abs/1304.0694}{arXiv:1304.0694}.
+\bibitem{berndt} B. C. Berndt, \emph{Ramanujan's Notebooks, Part III}, Springer, 1991.
+\bibitem{cooper} S. Cooper, \href{https://doi.org/10.1142/S1793042106000401}{The quintuple product identity}, Int. J. Number Theory 2 (2006), 115--161.
+\bibitem{lean} L. de Moura and S. Ullrich,
+\href{https://doi.org/10.1007/978-3-030-79876-5_37}{\emph{The Lean 4 theorem prover and programming language}},
+Automated Deduction---CADE 28, Lecture Notes in Comput. Sci. \textbf{12699} (2021), 625--635.
+\end{thebibliography}
+\clearpage
+\appendix
+\section{Pairings for the final rows}\label{app:pairs}
+
+Write $H$ for the right side selected in Section~7, with its four summands in the displayed order. The tables pair the positive and negative occurrences of each word in $T_i-H$. The left table serves twice because $T_1$ and $T_3$ have identical expressions and use the same $H$.
+
+\begin{itemize}
+\item \texttt{T.k} is the $k$th signed copy in $T_i$, reading from left to right and expanding integer coefficients into individual copies.
+\item \texttt{H.k.l} is term $l$ of the row in summand $k$ of $H$, with the multiplier of that summand placed first. Its sign in the table includes the subtraction of $H$.
+\item The table labels use one-based positions for readability. In expanding $C$, order the choices $B$ before $A$ as in Section~1. Brackets show the letters in slot order after resolving each $C$, before sorting. The symbol \texttt{1} denotes an empty list. The marked $z$ slot always comes last.
+\end{itemize}
+For instance, in the left table the first term of $-BR_5$ contributes $+BCz_5$ in the difference. Its $BA$ choice pairs with the $BA$ choice of $-C^2z_5$. The $AB$ occurrence from $+ABz_5$ pairs with the $AB$ choice of the same negative term. Neither pair requires a net slot swap. In general sort the source stably, pass the objects to the same ordered word and undo the destination's stable sort. This rule is its own inverse when the two columns are exchanged.
+
+\medskip
+\noindent\begin{minipage}[t]{.49\linewidth}
+\centering
+\textbf{$T_1$ and $T_3$ (16 pairs each)}\\[5pt]
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\hline
+Word & Positive & Negative\\
+\hline
+$AAz_5$ & \texttt{T.2[AA]} & \texttt{T.1[AA]}\\
+$ABz_5$ & \texttt{H.3.1[BA]} & \texttt{T.1[BA]}\\
+$ABz_5$ & \texttt{H.4.2[AB]} & \texttt{T.1[AB]}\\
+$Az_1$ & \texttt{T.8[A]} & \texttt{H.4.4[A]}\\
+$Az_2$ & \texttt{H.1.1[A]} & \texttt{H.2.3[A]}\\
+$Az_4$ & \texttt{H.1.4[A]} & \texttt{T.5[A]}\\
+$Az_4$ & \texttt{H.2.1[A]} & \texttt{T.6[A]}\\
+$Az_4$ & \texttt{H.4.3[A]} & \texttt{T.7[A]}\\
+$Az_6$ & \texttt{H.2.4[A]} & \texttt{H.4.1[A]}\\
+$BBz_5$ & \texttt{H.3.1[BB]} & \texttt{T.1[BB]}\\
+$Bz_0$ & \texttt{H.3.4[B]} & \texttt{H.1.3[B]}\\
+$Bz_1$ & \texttt{T.8[B]} & \texttt{H.1.2[B]}\\
+$Bz_2$ & \texttt{H.1.1[B]} & \texttt{H.2.3[B]}\\
+$Bz_3$ & \texttt{T.3[B]} & \texttt{H.2.2[B]}\\
+$Bz_3$ & \texttt{T.4[B]} & \texttt{H.3.3[B]}\\
+$Bz_4$ & \texttt{H.2.1[B]} & \texttt{H.3.2[B]}\\
+\hline
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{.49\linewidth}
+\centering
+\textbf{$T_2$ (17 pairs)}\\[5pt]
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\hline
+Word & Positive & Negative\\
+\hline
+$AAz_5$ & \texttt{T.2[AA]} & \texttt{H.2.4[AA]}\\
+$ABz_5$ & \texttt{H.4.1[BA]} & \texttt{H.2.4[BA]}\\
+$Az_1$ & \texttt{H.1.1[A]} & \texttt{T.7[A]}\\
+$Az_1$ & \texttt{H.2.3[A]} & \texttt{T.8[A]}\\
+$Az_2$ & \texttt{H.2.2[A]} & \texttt{H.3.3[A]}\\
+$Az_3$ & \texttt{H.1.4[A]} & \texttt{H.2.1[A]}\\
+$Az_4$ & \texttt{H.3.1[A]} & \texttt{T.6[A]}\\
+$Az_6$ & \texttt{H.3.4[A]} & \texttt{H.1.3[A]}\\
+$BBz_5$ & \texttt{H.4.1[BB]} & \texttt{T.1[BB]}\\
+$Bz_0$ & \texttt{H.4.4[B]} & \texttt{H.1.2[B]}\\
+$Bz_1$ & \texttt{H.1.1[B]} & \texttt{T.7[B]}\\
+$Bz_1$ & \texttt{H.2.3[B]} & \texttt{T.8[B]}\\
+$Bz_2$ & \texttt{H.2.2[B]} & \texttt{H.3.3[B]}\\
+$Bz_3$ & \texttt{T.3[B]} & \texttt{H.2.1[B]}\\
+$Bz_3$ & \texttt{T.4[B]} & \texttt{H.3.2[B]}\\
+$Bz_3$ & \texttt{T.5[B]} & \texttt{H.4.3[B]}\\
+$Bz_4$ & \texttt{H.3.1[B]} & \texttt{H.4.2[B]}\\
+\hline
+\end{tabular}
+\end{minipage}
+
+\medskip
+The tables account for $32,34,32$ labelled terms respectively. They check the last relabelling only. The matching that resolves each $C$ and the finite path composition are needed to reach this stage.
+
+\end{document}

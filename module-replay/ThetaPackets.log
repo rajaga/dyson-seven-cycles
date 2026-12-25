@@ -1,0 +1,2 @@
+'Seven.Gaussian.Cubic.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Gaussian.Quartic.withDenominators' depends on axioms: [propext, Classical.choice, Quot.sound]

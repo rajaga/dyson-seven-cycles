@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and specify the revision of the software used."
+type: software
+title: "Seven-cycles for Dyson rank from individual partitions — computational supplement"
+authors:
+  - family-names: Rajagopalan
+    given-names: Arun
+    affiliation: Vidai Labs
+    orcid: "https://orcid.org/0000-0001-7245-0420"
+license: MIT

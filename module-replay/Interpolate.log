@@ -1,0 +1,2 @@
+'Seven.Samples.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Samples.depth' depends on axioms: [propext, Classical.choice, Quot.sound]

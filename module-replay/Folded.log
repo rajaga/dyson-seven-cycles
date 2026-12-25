@@ -1,0 +1,2 @@
+'Seven.Folded.anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Folded.depth' depends on axioms: [propext, Classical.choice, Quot.sound]

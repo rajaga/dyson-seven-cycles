@@ -1,0 +1,7 @@
+'Seven.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.cubic1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.cubic2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.cubic3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.cutoff0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.cutoff1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.cutoff2' depends on axioms: [propext, Classical.choice, Quot.sound]

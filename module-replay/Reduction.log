@@ -1,0 +1,2 @@
+'Seven.Reduction.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Reduction.positiveCancel' depends on axioms: [propext, Classical.choice, Quot.sound]

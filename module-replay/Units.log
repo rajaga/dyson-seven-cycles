@@ -1,0 +1,2 @@
+'Seven.Bit.normCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.Bit.normSign' depends on axioms: [propext, Classical.choice, Quot.sound]
